@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Klychok/Klychok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ⚡ Klychok / Windows Developer
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,windows,git,github&theme=dark" alt="Tech Stack" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Klychok&show_icons=true&theme=radical&locale=ru&hide_border=true&bg_color=0d1117" alt="Статистика GitHub Klychok" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Klychok&layout=compact&theme=radical&locale=ru&hide_border=true&bg_color=0d1117" alt="Топ языков" />
+</p>
+
+</div>
